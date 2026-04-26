@@ -1,0 +1,6 @@
+path: E:\deep learning\ultralytics-8.3.163\datasets\URPC2020
+train: train/images
+val: valid/images
+test: test/images
+
+names: ['holothurian', 'echinus', 'scallop', 'starfish']
